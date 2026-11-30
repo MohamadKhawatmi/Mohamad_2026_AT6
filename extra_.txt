@@ -1,0 +1,4 @@
+The class has two methods. 
+The first method accepts a list of strings and attempts to convert each string into an integer. 
+It skips strings that cannot be converted, including decimal strings, and returns a new list containing only integers greater than zero.
+The second method displays a message indicating that validation has been completed.
